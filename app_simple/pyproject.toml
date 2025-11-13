@@ -1,0 +1,5 @@
+[project]
+name = "clean-arch-simple"
+version = "0.1.0"
+description = "Simple Clean Architecture style FastAPI app"
+requires-python = ">=3.13"

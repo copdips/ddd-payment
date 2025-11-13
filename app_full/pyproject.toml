@@ -1,0 +1,6 @@
+[project]
+name = "clean-arch-full"
+version = "0.1.0"
+description = "Clean Architecture + DDD FastAPI backend for banking-like payments"
+requires-python = ">=3.13"
+

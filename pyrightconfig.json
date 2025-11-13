@@ -1,0 +1,16 @@
+{
+  "include": [
+    "app_full",
+    "app_simple"
+  ],
+  "executionEnvironments": [
+    {
+      "root": "app_full",
+      "extraPaths": ["app_full"]
+    },
+    {
+      "root": "app_simple",
+      "extraPaths": ["app_simple"]
+    }
+  ]
+}
